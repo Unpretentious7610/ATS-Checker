@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ATS Resume Score Checker</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>ATS Resume Score Checker</h1>
+    <p>Apna resume text yahan paste karo ya resume PDF upload karo, phir ATS score dekho.</p>
+
+    <label for="resumeFile">Upload Resume PDF</label>
+    <input id="resumeFile" type="file" accept="application/pdf" />
+    <p id="fileStatus" class="file-status">Koi file select nahi hui.</p>
+
+    <label for="resumeText">Resume Text</label>
+    <textarea id="resumeText" placeholder="Resume ka text yahan paste karein..."></textarea>
+
+    <label for="keywords">Keywords (comma separated)</label>
+    <input id="keywords" type="text" placeholder="Example: JavaScript, communication, Excel" />
+
+    <button id="checkButton">Check ATS Score</button>
+
+    <section id="result" class="result hidden">
+      <h2>Your ATS Score</h2>
+      <p id="scoreValue"></p>
+      <ul id="scoreDetails"></ul>
+    </section>
+  </main>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.16.105/pdf.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
